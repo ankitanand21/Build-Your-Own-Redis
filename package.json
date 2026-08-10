@@ -1,0 +1,15 @@
+{
+  "name": "own-redis",
+  "version": "1.0.0",
+  "description": "A Redis clone built from scratch in Node.js (no external KV/Redis libraries) — TCP server, RESP protocol, multiple data types, expiry, persistence, pub/sub and transactions.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node cli.js",
+    "bench": "node benchmark.js",
+    "test": "node test/test.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
